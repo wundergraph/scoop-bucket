@@ -1,0 +1,22 @@
+{
+    "version": "1.0.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wundergraph/skills/releases/download/v1.0.0/wg-skills_1.0.0_windows_amd64.zip",
+            "bin": [
+                "wg-skills.exe"
+            ],
+            "hash": "15cfb13cb699f53bc55aaceab63c1e76b669e7dda01f3640c9b68ea9ff30cb27"
+        },
+        "arm64": {
+            "url": "https://github.com/wundergraph/skills/releases/download/v1.0.0/wg-skills_1.0.0_windows_arm64.zip",
+            "bin": [
+                "wg-skills.exe"
+            ],
+            "hash": "9922c33288a58b74f65dea6a39cb9d03606d2f9e7db132a9e10acc4366460689"
+        }
+    },
+    "homepage": "https://wundergraph.com",
+    "license": "Apache-2.0",
+    "description": "Standalone agent-first GraphQL \u0026 WunderGraph Cosmo CLI with embedded Agent Skills"
+}
