@@ -1,19 +1,19 @@
 {
-    "version": "1.1.2",
+    "version": "1.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wundergraph/skills/releases/download/v1.1.2/wg-skills_1.1.2_windows_amd64.zip",
+            "url": "https://github.com/wundergraph/skills/releases/download/v1.2.0/wg-skills_1.2.0_windows_amd64.zip",
             "bin": [
                 "wg-skills.exe"
             ],
-            "hash": "6b4bcec0906e5083f0524190f746cce2c45a0f572d2ee232ba2dc5aecb2ed360"
+            "hash": "5e721a497f4bd50f34e567a8183dc93915e08fe1d23f156480b478bcb24a9447"
         },
         "arm64": {
-            "url": "https://github.com/wundergraph/skills/releases/download/v1.1.2/wg-skills_1.1.2_windows_arm64.zip",
+            "url": "https://github.com/wundergraph/skills/releases/download/v1.2.0/wg-skills_1.2.0_windows_arm64.zip",
             "bin": [
                 "wg-skills.exe"
             ],
-            "hash": "09416b9803f409916748f65e53f1de45949e0b8cdb9fed4bf36956dfd4c86358"
+            "hash": "3ccc8400c9343e7f125840fa4719f4db5a958372fb89e79ee1de398ab7ee26c9"
         }
     },
     "homepage": "https://wundergraph.com",
